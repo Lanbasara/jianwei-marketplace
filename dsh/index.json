@@ -32,9 +32,22 @@
         ]
       },
       "dist-tags": {
-        "latest": "1.0.0"
+        "latest": "1.1.0"
       },
       "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1798640835,
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Lanbasara/jianwei.git",
+            "commit": "9c1cd37f27c93acc6b04fa907fde598c1513b806",
+            "path": "plugin"
+          }
+        },
         {
           "version": "1.0.0",
           "publishTimestamp": 1798552210,
